@@ -165,13 +165,13 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
 - **Choice:** Perspective projection along w (cube in a cube); sliders combine in one fixed order shown in the matrix panel, and lesson 6 teaches that rotations in different planes don't commute; 5D and 6D appear only as counts, never drawn; the 4D rotation planes arrive in lesson 8, xw first, then yw and zw; the slice view first appears in lesson 9.
 - **Why:** Straight-on projection along w hides the inner cube; a fixed order keeps the matrix readable, and teaching why order matters explains it; drawing 5D needs the generic engine (Later); pacing the sliders addresses the brief's six-planes risk; showing a view before it is taught would confuse a beginner. Confirmed by the user in review of PR #1, which changed the rotation-order and slice-view points.
 
-## 2026-10-27: Bundle budget (decided by Claude, pending review)
+## 2026-10-27: Bundle budget (decided by Claude)
 
 - **Question:** How big may the shipped JS and CSS be?
 - **Choice:** 50 KiB gzipped in total, enforced by `.local-ci` (`npm run size`).
 - **Why:** "Performance and minimalism get huge emphasis": a plain-WebGL2 renderer, lesson text and HTML/CSS matrices should fit well under this, so crossing it means something heavy slipped in.
 
-## 2026-10-27: Tesseract renderer details (decided by Claude, pending review)
+## 2026-10-27: Tesseract renderer details (decided by Claude)
 
 - **Question:** Details the renderer needed that the brief and outline left open.
 - **Choice:** Sliders combine in the order xy, xz, yz, xw, yw, zw (M = R_zw·…·R_xy, xy
@@ -187,7 +187,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   drawing on demand keeps an idle page at zero cost. Node's runner adds nothing to
   install.
 
-## 2026-10-28: Slice view details (decided by Claude, pending review)
+## 2026-10-28: Slice view details (decided by Claude)
 
 - **Question:** Details the slice view needed that the brief and outline left open.
 - **Choice:** The cut is the hyperplane w = h in the rotated shape's coordinates, with an
@@ -211,7 +211,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   the viewer at w = 3, and they match lesson 11's sandbox. Fully folded, the net matches the
   shadow only while the w sliders are at 0. User's choice.
 
-## 2026-10-28: Net view details (decided by Claude, pending review)
+## 2026-10-28: Net view details (decided by Claude)
 
 - **Question:** Details the net view needed that the brief and outline left open.
 - **Choice:** The base cube is the cell w = +1. The cells x = ±1, y = ±1 and z = ±1 hinge on
@@ -239,7 +239,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   comparison; clicking needs no extra controls. Start → turned makes M·v visible without
   a wall of 16 rows, and the marks tie the numbers to the picture. User's choice.
 
-## 2026-10-28: Linked view details (decided by Claude, pending review)
+## 2026-10-28: Linked view details (decided by Claude)
 
 - **Question:** Details the linked views needed that the choices above left open.
 - **Choice:** The shadow starts as the main view, the small column is 24% of the views'
@@ -264,7 +264,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   step of the same picture. Typing a number forces a real prediction, where choices
   invite guessing. User's choice.
 
-## 2026-10-28: Lesson shell and lesson 1 details (decided by Claude, pending review)
+## 2026-10-28: Lesson shell and lesson 1 details (decided by Claude)
 
 - **Question:** Details the shell and lesson 1 needed that the outline left open.
 - **Choice:**
@@ -303,7 +303,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   picture. At 4D the copy (w = 1) is nearer than the cube (w = 0), so its shadow is bigger
   and sits around the cube, not inside it as the outline first said. User's choice.
 
-## 2026-10-28: Lesson 2 details (decided by Claude, pending review)
+## 2026-10-28: Lesson 2 details (decided by Claude)
 
 - **Question:** Details lesson 2 needed that the outline and the choices above left open.
 - **Choice:**
@@ -337,7 +337,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   check makes the learner use the shortcut rather than read it. Fading the rest keeps
   color meaning only w and needs no line widths WebGL2 doesn't have. User's choice.
 
-## 2026-10-28: Lesson 3 details (decided by Claude, pending review)
+## 2026-10-28: Lesson 3 details (decided by Claude)
 
 - **Question:** Details lesson 3 needed that the outline and the choices above left open.
 - **Choice:**
@@ -383,7 +383,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
 - **Why:** The same mechanic as lesson 3, and the swept term of each column is visibly the
   column to its left one row up. User's choice.
 
-## 2026-10-30: Lesson 4 details (decided by Claude, pending review)
+## 2026-10-30: Lesson 4 details (decided by Claude)
 
 - **Question:** Details lesson 4 needed that the outline and the choice above left open.
 - **Choice:**
@@ -417,7 +417,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
 - **Why:** The user's choices. The same coordinates as lessons 2–4; exact values make the
   check's answer readable on the slider; one row at a time keeps each product on its own.
 
-## 2026-10-30: Lesson 5 details (decided by Claude, pending review)
+## 2026-10-30: Lesson 5 details (decided by Claude)
 
 - **Question:** Details lesson 5 needed that the outline and the choices above left open.
 - **Choice:**
@@ -449,7 +449,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
 - **Why:** The user's choice. The organization's rules already allow "pick an outcome", the
   prediction is still committed before the answer shows, and later lessons can reuse it.
 
-## 2026-10-30: Lesson 6 details (decided by Claude, pending review)
+## 2026-10-30: Lesson 6 details (decided by Claude)
 
 - **Question:** Details lesson 6 needed that the outline and the choice above left open.
 - **Choice:**
@@ -487,7 +487,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
 - **Why:** The user's choices. Nesting is the picture the outline promises; seeing what
   casts each lower shadow makes the missing 4D shape the one new thing.
 
-## 2026-10-30: Lesson 7 details (decided by Claude, pending review)
+## 2026-10-30: Lesson 7 details (decided by Claude)
 
 - **Question:** Details lesson 7 needed that the outline and the choices above left open.
 - **Choice:**
@@ -522,7 +522,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   inside-out turn the exact lower-rung picture of the tesseract's; the toggle keeps the
   shape for understanding and still shows the lower viewer's view.
 
-## 2026-10-30: Lesson 8 details (decided by Claude, pending review)
+## 2026-10-30: Lesson 8 details (decided by Claude)
 
 - **Question:** Details lesson 8 needed that the outline and the choices above left open.
 - **Choice:**
@@ -554,7 +554,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   the sandbox, so the cut never becomes a new kind of object; the faint shape shows why a
   hexagon appears.
 
-## 2026-10-30: Lesson 9 details (decided by Claude, pending review)
+## 2026-10-30: Lesson 9 details (decided by Claude)
 
 - **Question:** Details lesson 9 needed that the outline and the choices above left open.
 - **Choice:**
@@ -592,7 +592,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
 - **Why:** The user's choices. Thumbnails add no WebGL contexts and almost no bundle;
   π/8 shows the in-between box (2.16 long) on the way to the longest one at π/4.
 
-## 2026-11-14: Lesson 10 details (decided by Claude, pending review)
+## 2026-11-14: Lesson 10 details (decided by Claude)
 
 - **Question:** Details lesson 10 needed that the outline and the choices above left open.
 - **Choice:**
@@ -625,7 +625,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
 - **Why:** The user's choices. Brightness keeps color for w and needs no exception to the
   look rules; numbers give the checks and the text something to name.
 
-## 2026-11-14: Lesson 11 details (decided by Claude, pending review)
+## 2026-11-14: Lesson 11 details (decided by Claude)
 
 - **Question:** Details lesson 11 needed that the outline and the choices above left open.
 - **Choice:**
@@ -659,7 +659,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   and a Numbers view keeps the side panel to text, checks and sliders, as in lessons 7
   to 10.
 
-## 2026-11-14: Lesson 12 details (decided by Claude, pending review)
+## 2026-11-14: Lesson 12 details (decided by Claude)
 
 - **Question:** Details lesson 12 needed that the outline and the choices above left open.
 - **Choice:**
@@ -683,7 +683,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
 - **Why:** The round tests the rule from lesson 10 rather than a remembered picture: the
   only difference between the two prisms is which axis the bottom row leaves out.
 
-## 2026-11-15: Accessibility pass (decided by Claude, pending review)
+## 2026-11-15: Accessibility pass (decided by Claude)
 
 - **Question:** What the accessibility pass over the 12 lessons and the sandbox should
   change, against WCAG AA contrast, `prefers-reduced-motion` and a keyboard-only walk.
@@ -704,7 +704,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   step that opened with Next disabled, every lesson change and every view swap. The
   learner then had to Tab from the top past the views again. The field edges were 1.31:1.
 
-## 2026-11-15: Layout fit at 1440 × 800 and 1280 × 720 (decided by Claude, pending review)
+## 2026-11-15: Layout fit at 1440 × 800 and 1280 × 720 (decided by Claude)
 
 - **Question:** How to stop the side panel scrolling on long steps, and the flat net in a
   small view reaching over its caption, without making text smaller.
@@ -725,7 +725,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   and 10 at 1280 × 720. After, none do at either size. The views lose 96px of width,
   which their empty margins absorb.
 
-## 2026-11-15: The sandbox's numbers move into a Numbers view (decided by Claude, pending review)
+## 2026-11-15: The sandbox's numbers move into a Numbers view (decided by Claude)
 
 - **Question:** How to stop the sandbox's side panel scrolling, the one place left after
   the layout fit.
@@ -739,7 +739,7 @@ Entries dated 2026-10-27 were settled while writing the brief (`docs/BRIEF.md`).
   than a small view's 240px at 720px tall, so it ran over its caption; the matrix alone
   fits.
 
-## 2026-11-15: How the GitHub Pages deploy works (decided by Claude, pending review)
+## 2026-11-15: How the GitHub Pages deploy works (decided by Claude)
 
 - **Question:** How does the built site reach GitHub Pages without Actions?
 - **Choice:** `npm run deploy` (`scripts/deploy.mjs`) refuses unless the tree is clean and
